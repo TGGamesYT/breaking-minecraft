@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "breaking_minecraft",
+	"version": "${version}",
+	"name": "Breaking Minecraft",
+	"description": "Puts a pane of glass between you and the game window. The more blocks you mine, the more shattered your view becomes - from a single hairline crack to a fully blown-out, see-through hole. Place blocks to mend it.",
+	"authors": [
+		"tggamesyt"
+	],
+	"contact": {
+		"homepage": "https://github.com/tggamesyt/breaking_minecraft",
+		"sources": "https://github.com/tggamesyt/breaking_minecraft"
+	},
+	"license": "MIT",
+	"icon": "assets/breaking_minecraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.tggamesyt.breaking_minecraft.Breaking_minecraft"
+		],
+		"client": [
+			"dev.tggamesyt.breaking_minecraft.client.Breaking_minecraftClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "breaking_minecraft.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

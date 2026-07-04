@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"package": "dev.tggamesyt.breaking_minecraft.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"BlockBreakCounterMixin",
+		"BlockPlaceMixin",
+		"GameRendererMixin",
+		"GlassOverlayMixin",
+		"WindowMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
